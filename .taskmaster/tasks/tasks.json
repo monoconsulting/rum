@@ -1,0 +1,23 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": 1,
+        "title": "CLI Test Task Setup",
+        "description": "Create a placeholder task to verify Task-Master CLI functionality in this repository.",
+        "status": "in-progress",
+        "priority": "low",
+        "details": "Assigned to Codex. Use Task-Master CLI workflows to validate task creation, listing, and status updates without impacting production tasks.",
+        "testStrategy": "Run Task-Master CLI commands (list, show, update) and confirm the test task responds as expected.",
+        "systemPrompt": "You are Codex working in the rum repository. Use Task-Master CLI commands to validate that tasks can be listed and updated safely. Avoid modifying production data.",
+        "dependencies": [],
+        "subtasks": []
+      }
+    ],
+    "metadata": {
+      "created": "2025-09-17T06:01:52.5714534Z",
+      "updated": "2025-09-17T06:03:58.600Z",
+      "description": "Active tasks tracked for the master tag."
+    }
+  }
+}

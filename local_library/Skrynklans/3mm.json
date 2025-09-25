@@ -1,0 +1,611 @@
+{
+    "data": [
+        {
+            "BMC": "hss",
+            "description": "BLÅ flat",
+            "expressions": {
+                "tool_bodyLength": "28 mm",
+                "tool_description": "'BLÅ flat'",
+                "tool_diameter": "3.15 mm",
+                "tool_fluteLength": "17 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "38 mm",
+                "tool_shaftDiameter": "3.15 mm",
+                "tool_shoulderLength": "21.5 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3.15,
+                "HAND": true,
+                "LB": 28,
+                "LCF": 17,
+                "NOF": 2,
+                "OAL": 38,
+                "SFDM": 3.15,
+                "assemblyGaugeLength": 28,
+                "shoulder-diameter": 3.15,
+                "shoulder-length": 21.5
+            },
+            "guid": "95e54b16-9901-47e2-adce-40aa58ea44ab",
+            "last_modified": 1757843166317,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "cd8dbb0d-d121-4005-b930-abd4ffe34df2",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "1000 mmpm",
+                            "tool_spindleSpeed": "20000 rpm"
+                        },
+                        "f_n": 0.016666666666666666,
+                        "f_z": 0.025,
+                        "guid": "824ccc9d-c99d-4de9-95d8-864a5fbe1f16",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 20000,
+                        "n_ramp": 20000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 197.920337176157,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "BLÅ spetsigaste",
+            "expressions": {
+                "tool_bodyLength": "18 mm",
+                "tool_description": "'BLÅ spetsigaste'",
+                "tool_diameter": "3.15 mm",
+                "tool_fluteLength": "12 mm",
+                "tool_inclusiveAngle": "16 degrees",
+                "tool_overallLength": "28 mm",
+                "tool_shaftDiameter": "3.15 mm",
+                "tool_shoulderLength": "16 mm",
+                "tool_tipDiameter": "0.15 mm",
+                "tool_vendor": "''"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3.15,
+                "HAND": true,
+                "LB": 18,
+                "LCF": 12,
+                "NOF": 1,
+                "OAL": 28,
+                "SFDM": 3.15,
+                "TA": 8,
+                "assemblyGaugeLength": 18,
+                "shoulder-diameter": 3.15,
+                "shoulder-length": 16,
+                "tip-diameter": 0.15
+            },
+            "guid": "051a42af-8401-40a0-80a4-898c29e858b2",
+            "last_modified": 1757843166317,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "27e7ca00-afe4-457a-b5fb-cc878938bfd1",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.2,
+                        "guid": "645520fe-f71b-451c-b9bc-ce7d2e763ea9",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 49.48008429403925,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "BLÅ näst spetsigaste",
+            "expressions": {
+                "tool_bodyLength": "18 mm",
+                "tool_description": "'BLÅ näst spetsigaste'",
+                "tool_diameter": "3.15 mm",
+                "tool_fluteLength": "4.8 mm",
+                "tool_inclusiveAngle": "28.6 degrees",
+                "tool_overallLength": "28.5 mm",
+                "tool_shaftDiameter": "3.15 mm",
+                "tool_shoulderLength": "18 mm",
+                "tool_tipDiameter": "0.25 mm",
+                "tool_vendor": "''"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3.15,
+                "HAND": true,
+                "LB": 18,
+                "LCF": 4.8,
+                "NOF": 1,
+                "OAL": 28.5,
+                "SFDM": 3.15,
+                "TA": 14.3,
+                "assemblyGaugeLength": 18,
+                "shoulder-diameter": 3.15,
+                "shoulder-length": 18,
+                "tip-diameter": 0.25
+            },
+            "guid": "cdbbe2a1-ffe9-452a-a642-ce94ae43fba7",
+            "last_modified": 1757843166318,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "6676cdda-97cb-456e-a170-0696f7c2de5d",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.2,
+                        "guid": "645520fe-f71b-451c-b9bc-ce7d2e763ea9",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 49.48008429403925,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "BLÅ boll",
+            "expressions": {
+                "tool_bodyLength": "24.5 mm",
+                "tool_description": "'BLÅ boll'",
+                "tool_diameter": "3.15 mm",
+                "tool_fluteLength": "16.5 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "38.5 mm",
+                "tool_shaftDiameter": "3.15 mm",
+                "tool_shoulderLength": "22 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3.15,
+                "HAND": true,
+                "LB": 24.5,
+                "LCF": 16.5,
+                "NOF": 2,
+                "OAL": 38.5,
+                "SFDM": 3.15,
+                "assemblyGaugeLength": 24.5,
+                "shoulder-diameter": 3.15,
+                "shoulder-length": 22
+            },
+            "guid": "7017e55b-f76e-44ad-a5aa-521cb2a2a99c",
+            "last_modified": 1757843166318,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "e7f23e46-fbe5-44e4-9aae-c0b63174e020",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "0dfb4673-c65b-49dc-8b5a-1e92de0b2739",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 49.48008429403925,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "ti coated",
+            "description": "BLÅ med krage, borr-lik",
+            "expressions": {
+                "tool_bodyLength": "27 mm",
+                "tool_description": "'BLÅ med krage, borr-lik'",
+                "tool_diameter": "2 mm",
+                "tool_fluteLength": "10 mm",
+                "tool_inclusiveAngle": "117.5 degrees",
+                "tool_material": "'ti coated'",
+                "tool_overallLength": "37 mm",
+                "tool_shaftDiameter": "3.15 mm",
+                "tool_shoulderLength": "13 mm",
+                "tool_tipDiameter": "0.05 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 2,
+                "HAND": true,
+                "LB": 27,
+                "LCF": 10,
+                "NOF": 2,
+                "OAL": 37,
+                "SFDM": 3.15,
+                "TA": 58.75,
+                "assemblyGaugeLength": 27,
+                "shoulder-diameter": 2,
+                "shoulder-length": 13,
+                "tip-diameter": 0.05
+            },
+            "guid": "57f202c9-97c4-4afa-b351-5d958bafa3fb",
+            "last_modified": 1757843166319,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "243e55e6-47a0-4c5a-b31c-a0f03d7b7396",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "bbf8106c-84d6-4fa7-8538-8d24bf9e373e",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 31.415926535897928,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "GULD V-bit",
+            "expressions": {
+                "tool_bodyLength": "30 mm",
+                "tool_description": "'GULD V-bit'",
+                "tool_diameter": "6.15 mm",
+                "tool_fluteLength": "1.6 mm",
+                "tool_inclusiveAngle": "120 degrees",
+                "tool_overallLength": "40 mm",
+                "tool_shaftDiameter": "3.05 mm",
+                "tool_shoulderLength": "11.5 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6.15,
+                "HAND": true,
+                "LB": 30,
+                "LCF": 1.6,
+                "NOF": 2,
+                "OAL": 40,
+                "SFDM": 3.05,
+                "TA": 60,
+                "assemblyGaugeLength": 30,
+                "shoulder-diameter": 3.05,
+                "shoulder-length": 11.5,
+                "tip-diameter": 0
+            },
+            "guid": "7e73e1db-da31-4fb3-9a9a-e3919ec8fba7",
+            "last_modified": 1757843166319,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 2,
+                "length-offset": 2,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 2,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "27ff957d-831b-442d-9d42-f434ce96f50d",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "9bd58261-6dda-40b1-8c05-0fc88ec6d518",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 96.60397409788612,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "GULD ball",
+            "expressions": {
+                "tool_bodyLength": "29.7 mm",
+                "tool_cornerRadius": "(6.1/2) mm",
+                "tool_description": "'GULD ball'",
+                "tool_diameter": "6.1 mm",
+                "tool_fluteLength": "2 mm",
+                "tool_overallLength": "39.7 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6.1,
+                "HAND": true,
+                "LB": 29.7,
+                "LCF": 2,
+                "NOF": 2,
+                "OAL": 39.7,
+                "RE": 3.05,
+                "SFDM": 3.05,
+                "assemblyGaugeLength": 29.7,
+                "shoulder-diameter": 6.1,
+                "shoulder-length": 11.5
+            },
+            "guid": "d4686d32-d61e-44cc-8d2e-387311693f02",
+            "last_modified": 1757843166319,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 2,
+                "length-offset": 2,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 2,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "3d982961-430a-4974-9866-d2e321500c69",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "9bd58261-6dda-40b1-8c05-0fc88ec6d518",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 95.8185759344887,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "bull nose end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "GULD swoop",
+            "expressions": {
+                "tool_bodyLength": "30.2 mm",
+                "tool_cornerRadius": "1 mm",
+                "tool_description": "'GULD swoop'",
+                "tool_diameter": "2.5 mm",
+                "tool_fluteLength": "2 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "40.2 mm",
+                "tool_shaftDiameter": "3.05 mm",
+                "tool_shoulderLength": "11.9 mm",
+                "tool_tipLength": "0.6 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 2.5,
+                "HAND": true,
+                "LB": 30.2,
+                "LCF": 2,
+                "NOF": 2,
+                "OAL": 40.2,
+                "RE": 1,
+                "SFDM": 3.05,
+                "assemblyGaugeLength": 30.2,
+                "shoulder-diameter": 4.5,
+                "shoulder-length": 11.9,
+                "tip-length": 0.6
+            },
+            "guid": "a94a8252-decb-4990-9001-68909090028d",
+            "last_modified": 1757843166320,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 3,
+                "length-offset": 3,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 3,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "94378c41-1968-4d95-a072-ccd6d2fc48af",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "1c119876-9ad0-4c95-bd55-6c7cd3db8735",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 39.2699081698724,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "radius mill",
+            "unit": "millimeters",
+            "vendor": ""
+        }
+    ],
+    "version": 36
+}

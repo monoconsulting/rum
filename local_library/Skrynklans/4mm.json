@@ -1,0 +1,161 @@
+{
+    "data": [
+        {
+            "BMC": "carbide",
+            "description": "R1.0*20.5*D4* 50L*2F",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_cornerRadius": "0.25 mm",
+                "tool_description": "'R1.0*20.5*D4* 50L*2F'",
+                "tool_diameter": "0.5 mm",
+                "tool_fluteLength": "20.5 mm",
+                "tool_overallLength": "50 mm",
+                "tool_productId": "'R1.0*20.5*D4* 50L*2F'",
+                "tool_productLink": "'https://amzn.eu/d/iVTOabl'",
+                "tool_shaftDiameter": "4 mm",
+                "tool_shoulderLength": "20.5 mm",
+                "tool_taperAngle": "5 degrees",
+                "tool_taperedType": "'tapered_bull_nose'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.5,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 20.5,
+                "NOF": 2,
+                "OAL": 50,
+                "RE": 0.25,
+                "SFDM": 4,
+                "TA": 5,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 5.983397724671544,
+                "shoulder-length": 20.5
+            },
+            "guid": "4e2e46c8-d941-426f-8604-27f09726101b",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "R1.0*20.5*D4* 50L*2F",
+            "product-link": "https://amzn.eu/d/iVTOabl",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "12ad139b-bf3a-40c4-a1b9-4fd8000ecef8",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 7.853981633974482,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "tapered-type": "tapered_bull_nose",
+            "type": "tapered mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "carbide",
+            "description": "R0.5*20.5*D4* 50L*2F",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_cornerRadius": "0.5 mm",
+                "tool_description": "'R0.5*20.5*D4* 50L*2F'",
+                "tool_diameter": "1 mm",
+                "tool_fluteLength": "21.6 mm",
+                "tool_overallLength": "50 mm",
+                "tool_productId": "'R0.5*20.5*D4* 50L*2F'",
+                "tool_productLink": "'https://amzn.eu/d/iVTOabl'",
+                "tool_shaftDiameter": "4 mm",
+                "tool_shoulderLength": "21.6 mm",
+                "tool_taperAngle": "4 degrees",
+                "tool_taperedType": "'tapered_bull_nose'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 1,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 21.6,
+                "NOF": 2,
+                "OAL": 50,
+                "RE": 0.5,
+                "SFDM": 4,
+                "TA": 4,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 5.983397724671544,
+                "shoulder-length": 21.6
+            },
+            "guid": "00b09651-cb7c-4fa9-9d73-4d2823af73a4",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "R0.5*20.5*D4* 50L*2F",
+            "product-link": "https://amzn.eu/d/iVTOabl",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "12ad139b-bf3a-40c4-a1b9-4fd8000ecef8",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 15.707963267948964,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "tapered-type": "tapered_bull_nose",
+            "type": "tapered mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        }
+    ],
+    "version": 35
+}

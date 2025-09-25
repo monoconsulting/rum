@@ -1,0 +1,893 @@
+{
+    "data": [
+        {
+            "BMC": "hss",
+            "description": "SVART kwb 10mm",
+            "expressions": {
+                "tool_bodyLength": "43 mm",
+                "tool_description": "'SVART kwb 10mm'",
+                "tool_diameter": "10 mm",
+                "tool_fluteLength": "20.3 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "53 mm",
+                "tool_productLink": "'https://www.hornbach.se/p/fras-hss-kwb-10mm-sb-box/5025622/'",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "23 mm",
+                "tool_vendor": "'kwb'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 10,
+                "HAND": true,
+                "LB": 43,
+                "LCF": 20.3,
+                "NOF": 2,
+                "OAL": 53,
+                "SFDM": 8,
+                "assemblyGaugeLength": 43,
+                "shoulder-diameter": 10,
+                "shoulder-length": 23
+            },
+            "guid": "327e5a2b-8210-45db-846d-8da085ff60f7",
+            "last_modified": 1757788934213,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://www.hornbach.se/p/fras-hss-kwb-10mm-sb-box/5025622/",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "5b3f6329-33e2-4df0-b026-4259b6dd0d46",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 157.07963267948963,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "kwb"
+        },
+        {
+            "BMC": "hss",
+            "description": "SVART kwb 6mm",
+            "expressions": {
+                "tool_bodyLength": "41 mm",
+                "tool_description": "'SVART kwb 6mm'",
+                "tool_diameter": "6 mm",
+                "tool_fluteLength": "20.2 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "51 mm",
+                "tool_productLink": "'https://www.hornbach.se/p/notfras-kwb-hss-6mm-sb-box/5025620/'",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "23.3 mm",
+                "tool_vendor": "'kwb'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 41,
+                "LCF": 20.2,
+                "NOF": 2,
+                "OAL": 51,
+                "SFDM": 8,
+                "assemblyGaugeLength": 41,
+                "shoulder-diameter": 6,
+                "shoulder-length": 23.3
+            },
+            "guid": "08c32aa4-35ed-486c-ace7-f745db335375",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://www.hornbach.se/p/notfras-kwb-hss-6mm-sb-box/5025620/",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "5b3f6329-33e2-4df0-b026-4259b6dd0d46",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 94.2477796076938,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "kwb"
+        },
+        {
+            "BMC": "hss",
+            "description": "SVART kwb 12mm",
+            "expressions": {
+                "tool_bodyLength": "39 mm",
+                "tool_description": "'SVART kwb 12mm'",
+                "tool_diameter": "12 mm",
+                "tool_fluteLength": "19.45 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "49 mm",
+                "tool_productLink": "''",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "20 mm",
+                "tool_vendor": "'kwb'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12,
+                "HAND": true,
+                "LB": 39,
+                "LCF": 19.45,
+                "NOF": 2,
+                "OAL": 49,
+                "SFDM": 8,
+                "assemblyGaugeLength": 39,
+                "shoulder-diameter": 12,
+                "shoulder-length": 20
+            },
+            "guid": "ab8311d4-4b27-4d94-89f0-e24cf63f6ed1",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "5b3f6329-33e2-4df0-b026-4259b6dd0d46",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 188.4955592153876,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "kwb"
+        },
+        {
+            "BMC": "hss",
+            "description": "SVART Craftomat 10mm",
+            "expressions": {
+                "tool_bodyLength": "41.3 mm",
+                "tool_description": "'SVART Craftomat 10mm'",
+                "tool_diameter": "10 mm",
+                "tool_fluteLength": "20.2 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "51.3 mm",
+                "tool_productId": "'260925B102 10xL19 6xS8 MAN'",
+                "tool_productLink": "''",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "25.6 mm",
+                "tool_vendor": "'CRAFTOMAT'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 10,
+                "HAND": true,
+                "LB": 41.3,
+                "LCF": 20.2,
+                "NOF": 2,
+                "OAL": 51.3,
+                "SFDM": 8,
+                "assemblyGaugeLength": 41.3,
+                "shoulder-diameter": 10,
+                "shoulder-length": 25.6
+            },
+            "guid": "a877d376-4993-49f0-b4c5-5c5640edd5be",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "260925B102 10xL19 6xS8 MAN",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "5b3f6329-33e2-4df0-b026-4259b6dd0d46",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 157.07963267948963,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "CRAFTOMAT"
+        },
+        {
+            "BMC": "hss",
+            "description": "BLÅ kwb 10mm",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_description": "'BLÅ kwb 10mm'",
+                "tool_diameter": "10 mm",
+                "tool_fluteLength": "19 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "50 mm",
+                "tool_productLink": "''",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "21.6 mm",
+                "tool_vendor": "'kwb'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 10,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 19,
+                "NOF": 2,
+                "OAL": 50,
+                "SFDM": 8,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 10,
+                "shoulder-length": 21.6
+            },
+            "guid": "de1a9f31-7056-4630-8754-127fd4d4e296",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "5b3f6329-33e2-4df0-b026-4259b6dd0d46",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 157.07963267948963,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "kwb"
+        },
+        {
+            "BMC": "hss",
+            "description": "BLÅ kwb 12mm",
+            "expressions": {
+                "tool_bodyLength": "40.3 mm",
+                "tool_description": "'BLÅ kwb 12mm'",
+                "tool_diameter": "12 mm",
+                "tool_fluteLength": "19 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "50.3 mm",
+                "tool_productLink": "''",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "20 mm",
+                "tool_vendor": "'kwb'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12,
+                "HAND": true,
+                "LB": 40.3,
+                "LCF": 19,
+                "NOF": 2,
+                "OAL": 50.3,
+                "SFDM": 8,
+                "assemblyGaugeLength": 40.3,
+                "shoulder-diameter": 12,
+                "shoulder-length": 20
+            },
+            "guid": "721aad50-9efe-4809-952f-d0e8a8217c52",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "5b3f6329-33e2-4df0-b026-4259b6dd0d46",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 188.4955592153876,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "kwb"
+        },
+        {
+            "BMC": "hss",
+            "description": "SVART kwb 16",
+            "expressions": {
+                "tool_bodyLength": "38 mm",
+                "tool_cornerRadius": "(3.8/2) mm",
+                "tool_description": "'SVART kwb 16'",
+                "tool_diameter": "15.75 mm",
+                "tool_fluteLength": "20 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "48 mm",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "20.5 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 15.75,
+                "HAND": true,
+                "LB": 38,
+                "LCF": 20,
+                "NOF": 2,
+                "OAL": 48,
+                "RE": 1.9,
+                "SFDM": 8,
+                "assemblyGaugeLength": 38,
+                "shoulder-diameter": 15.75,
+                "shoulder-length": 20.5
+            },
+            "guid": "c6759b93-c4d0-4b01-ba8d-4daa00997c1e",
+            "last_modified": 1757789945894,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 2,
+                "length-offset": 2,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 2,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "3b6ebdbe-db8f-473a-9432-69e2deae0b1e",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 247.40042147019625,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "bull nose end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "SVART kwb 12.7",
+            "expressions": {
+                "tool_bodyLength": "27.6 mm",
+                "tool_description": "'SVART kwb 12.7'",
+                "tool_diameter": "12.7 mm",
+                "tool_fluteLength": "9.3 mm",
+                "tool_overallLength": "37.6 mm",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "13.3 mm",
+                "tool_tipDiameter": "1.5 mm",
+                "tool_vendor": "'kwb'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12.7,
+                "HAND": true,
+                "LB": 27.6,
+                "LCF": 9.3,
+                "NOF": 2,
+                "OAL": 37.6,
+                "SFDM": 8,
+                "TA": 45,
+                "assemblyGaugeLength": 27.6,
+                "shoulder-diameter": 8,
+                "shoulder-length": 13.3,
+                "tip-diameter": 1.5
+            },
+            "guid": "74f0f377-67d8-41ef-bfa5-f8053e4added",
+            "last_modified": 1757790057505,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 3,
+                "length-offset": 3,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 3,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "97ec2757-2f59-4516-a7c3-192f2898be67",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 199.4911335029518,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "kwb"
+        },
+        {
+            "BMC": "hss",
+            "description": "SVART kwb 9.5",
+            "expressions": {
+                "tool_bodyLength": "33.5 mm",
+                "tool_description": "'SVART kwb 9.5'",
+                "tool_diameter": "9.5 mm",
+                "tool_fluteLength": "8 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "43.5 mm",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "10 mm",
+                "tool_vendor": "'kwb'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 9.5,
+                "HAND": true,
+                "LB": 33.5,
+                "LCF": 8,
+                "NOF": 2,
+                "OAL": 43.5,
+                "SFDM": 8,
+                "assemblyGaugeLength": 33.5,
+                "shoulder-diameter": 9.5,
+                "shoulder-length": 10
+            },
+            "guid": "f533cf86-c6ec-45b7-902e-7862864a97a8",
+            "last_modified": 1757790138064,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 4,
+                "length-offset": 4,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 4,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "7a9649f0-ee3c-496d-bcc6-b7f494494b75",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 149.22565104551518,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": "kwb"
+        },
+        {
+            "BMC": "hss",
+            "description": "SVART kwb 12.7",
+            "expressions": {
+                "tool_bodyLength": "27 mm",
+                "tool_description": "'SVART kwb 12.7'",
+                "tool_diameter": "12.7 mm",
+                "tool_fluteLength": "9 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "37 mm",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "12.6 mm",
+                "tool_vendor": "'kwb'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12.7,
+                "HAND": true,
+                "LB": 27,
+                "LCF": 9,
+                "NOF": 2,
+                "OAL": 37,
+                "SFDM": 8,
+                "assemblyGaugeLength": 27,
+                "shoulder-diameter": 12.7,
+                "shoulder-length": 12.6
+            },
+            "guid": "05d2cc2c-38c2-4960-8a67-4e4585175984",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 4,
+                "length-offset": 4,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 4,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "7a9649f0-ee3c-496d-bcc6-b7f494494b75",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 199.4911335029518,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": "kwb"
+        },
+        {
+            "BMC": "carbide",
+            "description": "GRÖN Ball Nose End Mill 25mm",
+            "expressions": {
+                "tool_bodyLength": "37.3 mm",
+                "tool_description": "'GRÖN Ball Nose End Mill 25mm'",
+                "tool_diameter": "25 mm",
+                "tool_fluteLength": "14 mm",
+                "tool_material": "'carbide'",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "47.3 mm",
+                "tool_productLink": "'https://www.aliexpress.com/item/1005003777327573.html'",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "14 mm",
+                "tool_vendor": "'AliExpress: lavie Store'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 25,
+                "HAND": true,
+                "LB": 37.3,
+                "LCF": 14,
+                "NOF": 2,
+                "OAL": 47.3,
+                "SFDM": 8,
+                "assemblyGaugeLength": 37.3,
+                "shoulder-diameter": 25,
+                "shoulder-length": 14
+            },
+            "guid": "518bc7fe-7b0f-495b-9d3e-36a594e3f843",
+            "last_modified": 1757790466438,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 5,
+                "length-offset": 5,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 5,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://www.aliexpress.com/item/1005003777327573.html",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "3aee50f1-8940-4104-b3a0-a08464747a1d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 392.69908169872417,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": "AliExpress: lavie Store"
+        },
+        {
+            "BMC": "carbide",
+            "description": "GRÖN Ball Nose End Mill 32mm",
+            "expressions": {
+                "tool_bodyLength": "41 mm",
+                "tool_description": "'GRÖN Ball Nose End Mill 32mm'",
+                "tool_diameter": "32 mm",
+                "tool_fluteLength": "19.5 mm",
+                "tool_material": "'carbide'",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "51 mm",
+                "tool_productLink": "'https://www.aliexpress.com/item/1005003777327573.html'",
+                "tool_shaftDiameter": "8 mm",
+                "tool_shoulderLength": "19.5 mm",
+                "tool_vendor": "'AliExpress: lavie Store'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 32,
+                "HAND": true,
+                "LB": 41,
+                "LCF": 19.5,
+                "NOF": 2,
+                "OAL": 51,
+                "SFDM": 8,
+                "assemblyGaugeLength": 41,
+                "shoulder-diameter": 32,
+                "shoulder-length": 19.5
+            },
+            "guid": "2c591dd1-f2f9-4ed7-991a-a5b7b84d0299",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 5,
+                "length-offset": 5,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 5,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://www.aliexpress.com/item/1005003777327573.html",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "3aee50f1-8940-4104-b3a0-a08464747a1d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 502.6548245743669,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": "AliExpress: lavie Store"
+        }
+    ],
+    "version": 35
+}

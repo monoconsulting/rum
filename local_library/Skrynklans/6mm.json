@@ -1,0 +1,2489 @@
+{
+    "data": [
+        {
+            "BMC": "carbide",
+            "description": "Two flute flat end mill 3×6×8×52",
+            "expressions": {
+                "tool_assemblyGaugeLength": "42 mm",
+                "tool_description": "'Two flute flat end mill 3×6×8×52'",
+                "tool_diameter": "3 mm",
+                "tool_fluteLength": "6 mm",
+                "tool_material": "'carbide'",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "52 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "8 mm",
+                "tool_vendor": "'SUN'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3,
+                "HAND": true,
+                "LB": 42,
+                "LCF": 6,
+                "NOF": 2,
+                "OAL": 52,
+                "SFDM": 6,
+                "assemblyGaugeLength": 42,
+                "shoulder-diameter": 3,
+                "shoulder-length": 8
+            },
+            "guid": "bd907524-d9ff-4091-82b8-665cc42b9f24",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "93852555-9e8b-4367-9a45-b0a0b819799f",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 47.1238898038469,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "SUN"
+        },
+        {
+            "BMC": "carbide",
+            "description": "Two flute flat end mill 2×6×7×51",
+            "expressions": {
+                "tool_bodyLength": "41 mm",
+                "tool_description": "'Two flute flat end mill 2×6×7×51'",
+                "tool_diameter": "2 mm",
+                "tool_fluteLength": "6 mm",
+                "tool_material": "'carbide'",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "51 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "7 mm",
+                "tool_vendor": "'SUN'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 2,
+                "HAND": true,
+                "LB": 41,
+                "LCF": 6,
+                "NOF": 2,
+                "OAL": 51,
+                "SFDM": 6,
+                "assemblyGaugeLength": 41,
+                "shoulder-diameter": 2,
+                "shoulder-length": 7
+            },
+            "guid": "26b4da94-6b52-4683-899a-f53b2c52ae9b",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "93852555-9e8b-4367-9a45-b0a0b819799f",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 31.415926535897928,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "SUN"
+        },
+        {
+            "BMC": "hss",
+            "description": "Two flute flat end mill 4x6x11x55",
+            "expressions": {
+                "tool_bodyLength": "45 mm",
+                "tool_vendor": "'SUN'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 4,
+                "HAND": true,
+                "LB": 45,
+                "LCF": 6,
+                "NOF": 2,
+                "OAL": 55,
+                "SFDM": 6,
+                "assemblyGaugeLength": 45,
+                "shoulder-diameter": 4,
+                "shoulder-length": 11
+            },
+            "guid": "cba62e25-01fa-47ad-995d-571dab0ccd51",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "93852555-9e8b-4367-9a45-b0a0b819799f",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 62.831853071795855,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "SUN"
+        },
+        {
+            "BMC": "hss",
+            "description": "Two flute flat end mill 3x6L",
+            "expressions": {
+                "tool_bodyLength": "53 mm",
+                "tool_description": "'Two flute flat end mill 3x6L'",
+                "tool_diameter": "3 mm",
+                "tool_fluteLength": "21 mm",
+                "tool_overallLength": "63 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "26 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3,
+                "HAND": true,
+                "LB": 53,
+                "LCF": 21,
+                "NOF": 2,
+                "OAL": 63,
+                "SFDM": 6,
+                "assemblyGaugeLength": 53,
+                "shoulder-diameter": 3,
+                "shoulder-length": 26
+            },
+            "guid": "dd6a5e5c-44c3-481f-8898-eab78e0d4b9b",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "93852555-9e8b-4367-9a45-b0a0b819799f",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 47.1238898038469,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "Two flute flat end mill 6x6x24x68",
+            "expressions": {
+                "tool_bodyLength": "38 mm",
+                "tool_description": "'Two flute flat end mill 6x6x24x68'",
+                "tool_fluteLength": "24 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "68 mm",
+                "tool_shoulderLength": "24 mm",
+                "tool_vendor": "'SUN'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 38,
+                "LCF": 24,
+                "NOF": 2,
+                "OAL": 68,
+                "SFDM": 6,
+                "assemblyGaugeLength": 38,
+                "shoulder-diameter": 6,
+                "shoulder-length": 24
+            },
+            "guid": "74de918d-4bd5-4a8d-9690-aa41d9038b76",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "1200 mmpm",
+                            "tool_spindleSpeed": "20000 rpm"
+                        },
+                        "f_n": 0.016666666666666666,
+                        "f_z": 0.03,
+                        "guid": "2e64a67c-ccbc-4ae6-8dde-49fab6a1aa99",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 20000,
+                        "n_ramp": 20000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 376.9911184307752,
+                        "v_f": 1200,
+                        "v_f_leadIn": 1200,
+                        "v_f_leadOut": 1200,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1200
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "SUN"
+        },
+        {
+            "BMC": "hss",
+            "description": "Two flute flat end mill 5x6x13x57",
+            "expressions": {
+                "tool_bodyLength": "47 mm",
+                "tool_description": "'Two flute flat end mill 5x6x13x57'",
+                "tool_diameter": "5 mm",
+                "tool_fluteLength": "13 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "57 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "21 mm",
+                "tool_vendor": "'SUN'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 5,
+                "HAND": true,
+                "LB": 47,
+                "LCF": 13,
+                "NOF": 2,
+                "OAL": 57,
+                "SFDM": 6,
+                "assemblyGaugeLength": 47,
+                "shoulder-diameter": 5,
+                "shoulder-length": 21
+            },
+            "guid": "790a5887-388f-4ead-9ac6-140114b2648a",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "996631b4-8eb8-4d5f-a2b6-7824b5512549",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 78.5398163397448,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "SUN"
+        },
+        {
+            "BMC": "hss",
+            "description": "Two flute flat end mill 6x6x13x57",
+            "expressions": {
+                "tool_bodyLength": "47 mm",
+                "tool_description": "'Two flute flat end mill 6x6x13x57'",
+                "tool_diameter": "6 mm",
+                "tool_fluteLength": "13 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "57 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "21 mm",
+                "tool_vendor": "'SUN'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 47,
+                "LCF": 13,
+                "NOF": 2,
+                "OAL": 57,
+                "SFDM": 6,
+                "assemblyGaugeLength": 47,
+                "shoulder-diameter": 6,
+                "shoulder-length": 21
+            },
+            "guid": "6e148e7f-bafc-47a0-9e89-e29cbc2f9bc2",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "996631b4-8eb8-4d5f-a2b6-7824b5512549",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 94.2477796076938,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "SUN"
+        },
+        {
+            "BMC": "hss",
+            "description": "WU2F-D6.0-L24",
+            "expressions": {
+                "tool_bodyLength": "31 mm",
+                "tool_description": "'WU2F-D6.0-L24'",
+                "tool_fluteLength": "31 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "60 mm",
+                "tool_shoulderLength": "31 mm",
+                "tool_vendor": "'Spetools'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 31,
+                "LCF": 31,
+                "NOF": 2,
+                "OAL": 60,
+                "SFDM": 6,
+                "assemblyGaugeLength": 31,
+                "shoulder-diameter": 6,
+                "shoulder-length": 31
+            },
+            "guid": "b5241aa7-1dc1-4c99-b6f9-c9c5c68e1dc2",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "550 mmpm",
+                            "tool_spindleSpeed": "18000 rpm"
+                        },
+                        "f_n": 0.018518518518518517,
+                        "f_z": 0.015277777777777776,
+                        "guid": "6b705c5d-bc15-4d49-9aa7-34b0b19fba1d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 18000,
+                        "n_ramp": 18000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 339.29200658769764,
+                        "v_f": 550,
+                        "v_f_leadIn": 550,
+                        "v_f_leadOut": 550,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 550
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "Spetools"
+        },
+        {
+            "BMC": "hss",
+            "description": "WD2F-D6.0-L24",
+            "expressions": {
+                "tool_bodyLength": "31 mm",
+                "tool_description": "'WD2F-D6.0-L24'",
+                "tool_fluteLength": "31 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "60 mm",
+                "tool_productLink": "'https://amzn.eu/d/cLYa9TD'",
+                "tool_shoulderLength": "31 mm",
+                "tool_vendor": "'Spetools'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 31,
+                "LCF": 31,
+                "NOF": 2,
+                "OAL": 60,
+                "SFDM": 6,
+                "assemblyGaugeLength": 31,
+                "shoulder-diameter": 6,
+                "shoulder-length": 31
+            },
+            "guid": "ae9e4481-1d28-4d57-b256-7a84ab0f51f6",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://amzn.eu/d/cLYa9TD",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "1000 mmpm",
+                            "tool_spindleSpeed": "18000 rpm"
+                        },
+                        "f_n": 0.018518518518518517,
+                        "f_z": 0.027777777777777776,
+                        "guid": "6b705c5d-bc15-4d49-9aa7-34b0b19fba1d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 18000,
+                        "n_ramp": 18000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 339.29200658769764,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "Spetools"
+        },
+        {
+            "BMC": "hss",
+            "description": "Spiral End Mill Up&DOWN CUT",
+            "expressions": {
+                "tool_bodyLength": "65 mm",
+                "tool_description": "'Spiral End Mill Up&DOWN CUT'",
+                "tool_fluteLength": "32 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "75 mm",
+                "tool_productId": "'SP2FC-D6-L32'",
+                "tool_productLink": "'https://amzn.eu/d/9qByoIB'",
+                "tool_shoulderLength": "39.6 mm",
+                "tool_vendor": "'SpeTools'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 65,
+                "LCF": 32,
+                "NOF": 2,
+                "OAL": 75,
+                "SFDM": 6,
+                "assemblyGaugeLength": 65,
+                "shoulder-diameter": 6,
+                "shoulder-length": 39.6
+            },
+            "guid": "ad038bfd-b87d-4cdb-9cc9-76bdb5193e69",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "SP2FC-D6-L32",
+            "product-link": "https://amzn.eu/d/9qByoIB",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "1500 mmpm",
+                            "tool_spindleSpeed": "15000 rpm"
+                        },
+                        "f_n": 0.022222222222222223,
+                        "f_z": 0.05,
+                        "guid": "c30608a0-8d18-4e0b-ac70-6c115a7d8ba0",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 15000,
+                        "n_ramp": 15000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 282.7433388230814,
+                        "v_f": 1500,
+                        "v_f_leadIn": 1500,
+                        "v_f_leadOut": 1500,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1500
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "SpeTools"
+        },
+        {
+            "BMC": "hss",
+            "description": "SpeTool 30 grader V spårfräs 6 mm skaft 0,2 mm spets SEP-X-beläggning VHM graveringsstygn 2D 3D CNC-gravyr",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_description": "'SpeTool 30 grader V spårfräs 6 mm skaft 0,2 mm spets SEP-X-beläggning VHM graveringsstygn 2D 3D CNC-gravyr'",
+                "tool_diameter": "6 mm",
+                "tool_fluteLength": "18 mm",
+                "tool_overallLength": "50 mm",
+                "tool_productLink": "'https://amzn.eu/d/cEKPHdi'",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "20 mm",
+                "tool_taperAngle": "15 degrees",
+                "tool_tipDiameter": "0.2 mm",
+                "tool_vendor": "'SpeTool'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 18,
+                "NOF": 2,
+                "OAL": 50,
+                "SFDM": 6,
+                "TA": 15,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 6,
+                "shoulder-length": 20,
+                "tip-diameter": 0.2
+            },
+            "guid": "abbffb0c-ed32-436f-a198-2ea356e1423d",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://amzn.eu/d/cEKPHdi",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_spindleSpeed": "20000 rpm"
+                        },
+                        "f_n": 0.016666666666666666,
+                        "f_z": 0.025,
+                        "guid": "c5317151-78a0-4a9e-ab1a-8735ee65b241",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 20000,
+                        "n_ramp": 20000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 376.9911184307752,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "hss",
+            "description": "SpeTool Facing Router 2 Flute 60 Degree V Slot Router 12 mm Cutting Diameter 6 mm Shank CNC Router Shank for Veins, Bevel and V-Grooves.",
+            "expressions": {
+                "tool_diameter": "12 mm",
+                "tool_fluteLength": "13 mm",
+                "tool_productId": "'ECP2F-D12-D6-60'",
+                "tool_productLink": "'https://amzn.eu/d/4nfapKA'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12,
+                "HAND": true,
+                "LB": 41,
+                "LCF": 13,
+                "NOF": 2,
+                "OAL": 51,
+                "SFDM": 6,
+                "TA": 30,
+                "assemblyGaugeLength": 41,
+                "shoulder-diameter": 6,
+                "shoulder-length": 24,
+                "tip-diameter": 0
+            },
+            "guid": "34d6e34f-daaf-4dd0-afba-3127df5ca209",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "ECP2F-D12-D6-60",
+            "product-link": "https://amzn.eu/d/4nfapKA",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_spindleSpeed": "12000 rpm"
+                        },
+                        "f_n": 0.027777777777777783,
+                        "f_z": 0.041666666666666664,
+                        "guid": "3583030a-5b9d-4b16-b8f3-84f6c5cd5992",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000,
+                        "n_ramp": 12000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 452.3893421169302,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "hss",
+            "description": "6x15°x0.3x50",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_description": "'6x15°x0.3x50'",
+                "tool_diameter": "6 mm",
+                "tool_fluteLength": "35 mm",
+                "tool_inclusiveAngle": "15 degrees",
+                "tool_overallLength": "50 mm",
+                "tool_productLink": "'https://amzn.eu/d/dIshsCQ'",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "35 mm",
+                "tool_tipDiameter": "0.3 mm",
+                "tool_vendor": "'YMWEMA'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 35,
+                "NOF": 2,
+                "OAL": 50,
+                "SFDM": 6,
+                "TA": 7.5,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 6,
+                "shoulder-length": 35,
+                "tip-diameter": 0.3
+            },
+            "guid": "3b4452b9-2819-4bb9-87e7-4aaca84c8168",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://amzn.eu/d/dIshsCQ",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "500 mmpm"
+                        },
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.05,
+                        "guid": "3ac4e9c6-5e10-45da-9ba1-9be4ef604177",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 94.2477796076938,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "YMWEMA"
+        },
+        {
+            "BMC": "hss",
+            "description": "R0.25-30.5-D6-TiAlN",
+            "expressions": {
+                "tool_cornerRadius": "0 mm",
+                "tool_diameter": "0.26 mm",
+                "tool_fluteLength": "28.8 mm",
+                "tool_number": "99",
+                "tool_productId": "'R0.25*30.5*D6*75L*2F'",
+                "tool_productLink": "'https://amzn.eu/d/bAe6TTt'",
+                "tool_shoulderLength": "28.8 mm",
+                "tool_taperAngle": "5.2 degrees",
+                "tool_taperedType": "'tapered_bull_nose'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.26,
+                "HAND": true,
+                "LB": 65,
+                "LCF": 28.8,
+                "NOF": 2,
+                "OAL": 75,
+                "RE": 0,
+                "SFDM": 6,
+                "TA": 5.2,
+                "assemblyGaugeLength": 65,
+                "shoulder-diameter": 0.5,
+                "shoulder-length": 28.8
+            },
+            "guid": "fd5c5b5b-5e6a-49fc-9333-d6fe1a92d964",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 99,
+                "length-offset": 99,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 99,
+                "turret": 0
+            },
+            "product-id": "R0.25*30.5*D6*75L*2F",
+            "product-link": "https://amzn.eu/d/bAe6TTt",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "af0e0b7f-3e79-4242-a3b9-7a00c0982adb",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 4.08407044966673,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "tapered-type": "tapered_bull_nose",
+            "type": "tapered mill",
+            "unit": "millimeters",
+            "vendor": "SpeTools"
+        },
+        {
+            "BMC": "ti coated",
+            "description": "Chamfer Router 6mm Shank 90 Degrees Engraving Pin VHM 2 Cutting V Grid Router CNC Milling Cutter Shank Router 12mm Cutting Diameter Engraving Router V-Bit Wood Router Bit for Veins Chamfering",
+            "expressions": {
+                "tool_bodyLength": "41 mm",
+                "tool_description": "'Chamfer Router 6mm Shank 90 Degrees Engraving Pin VHM 2 Cutting V Grid Router CNC Milling Cutter Shank Router 12mm Cutting Diameter Engraving Router V-Bit Wood Router Bit for Veins Chamfering'",
+                "tool_diameter": "12 mm",
+                "tool_fluteLength": "12.8 mm",
+                "tool_inclusiveAngle": "90 degrees",
+                "tool_material": "'ti coated'",
+                "tool_overallLength": "51 mm",
+                "tool_productLink": "'https://amzn.eu/d/dlCiths'",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "19.15 mm",
+                "tool_vendor": "'SpeTool'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12,
+                "HAND": true,
+                "LB": 41,
+                "LCF": 12.8,
+                "NOF": 2,
+                "OAL": 51,
+                "SFDM": 6,
+                "TA": 45,
+                "assemblyGaugeLength": 41,
+                "shoulder-diameter": 6,
+                "shoulder-length": 19.15,
+                "tip-diameter": 0
+            },
+            "guid": "165fc44c-3171-4bb3-863c-fc4d9acd57b6",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://amzn.eu/d/dlCiths",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "9126117e-fef1-4dda-8d4f-ace0a74a21ba",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 188.4955592153876,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "carbide",
+            "description": "R1.5*30.5*D6* 75L*2F",
+            "expressions": {
+                "tool_cornerRadius": "0.5 mm",
+                "tool_description": "'R1.5*30.5*D6* 75L*2F'",
+                "tool_diameter": "3 mm",
+                "tool_productId": "'R1.5*30.5*D6* 75L*2F'",
+                "tool_productLink": "'https://amzn.eu/d/d9xSrMm'",
+                "tool_shaftDiameter": "6 mm",
+                "tool_taperAngle": "2,8 degrees"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 3,
+                "HAND": true,
+                "LB": 55,
+                "LCF": 30.5,
+                "NOF": 2,
+                "OAL": 75,
+                "RE": 0.5,
+                "SFDM": 6,
+                "TA": 2.8,
+                "assemblyGaugeLength": 55,
+                "shoulder-diameter": 5.983397724671544,
+                "shoulder-length": 30.5
+            },
+            "guid": "0a9059a2-ed5b-42b6-9987-5a78033679cf",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "R1.5*30.5*D6* 75L*2F",
+            "product-link": "https://amzn.eu/d/d9xSrMm",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "12ad139b-bf3a-40c4-a1b9-4fd8000ecef8",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 47.1238898038469,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "tapered-type": "tapered_bull_nose",
+            "type": "tapered mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "carbide",
+            "description": "R1.0*30.5*D6* 75L*2F",
+            "expressions": {
+                "tool_cornerRadius": "0.5 mm",
+                "tool_description": "'R1.0*30.5*D6* 75L*2F'",
+                "tool_diameter": "2 mm",
+                "tool_productId": "'R1.0*30.5*D6* 75L*2F'",
+                "tool_productLink": "'https://amzn.eu/d/c2bcSvI'",
+                "tool_shaftDiameter": "6 mm",
+                "tool_taperAngle": "3.8 degrees"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 2,
+                "HAND": true,
+                "LB": 55,
+                "LCF": 30.5,
+                "NOF": 2,
+                "OAL": 75,
+                "RE": 0.5,
+                "SFDM": 6,
+                "TA": 3.8,
+                "assemblyGaugeLength": 55,
+                "shoulder-diameter": 5.983397724671544,
+                "shoulder-length": 30.5
+            },
+            "guid": "0977f318-c02b-440d-a436-c30d1ac4f5c7",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "R1.0*30.5*D6* 75L*2F",
+            "product-link": "https://amzn.eu/d/c2bcSvI",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "12ad139b-bf3a-40c4-a1b9-4fd8000ecef8",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 31.415926535897928,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "tapered-type": "tapered_bull_nose",
+            "type": "tapered mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "carbide",
+            "description": "R1.0*20.5*D4* 50L*2F",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_cornerRadius": "0.25 mm",
+                "tool_description": "'R1.0*20.5*D4* 50L*2F'",
+                "tool_diameter": "0.5 mm",
+                "tool_fluteLength": "20.5 mm",
+                "tool_overallLength": "50 mm",
+                "tool_productId": "'R1.0*20.5*D4* 50L*2F'",
+                "tool_productLink": "'https://amzn.eu/d/iVTOabl'",
+                "tool_shaftDiameter": "4 mm",
+                "tool_shoulderLength": "20.5 mm",
+                "tool_taperAngle": "5 degrees",
+                "tool_taperedType": "'tapered_bull_nose'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 0.5,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 20.5,
+                "NOF": 2,
+                "OAL": 50,
+                "RE": 0.25,
+                "SFDM": 4,
+                "TA": 5,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 5.983397724671544,
+                "shoulder-length": 20.5
+            },
+            "guid": "4e2e46c8-d941-426f-8604-27f09726101b",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "R1.0*20.5*D4* 50L*2F",
+            "product-link": "https://amzn.eu/d/iVTOabl",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "12ad139b-bf3a-40c4-a1b9-4fd8000ecef8",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 7.853981633974482,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "tapered-type": "tapered_bull_nose",
+            "type": "tapered mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "carbide",
+            "description": "R0.5*20.5*D4* 50L*2F",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_cornerRadius": "0.5 mm",
+                "tool_description": "'R0.5*20.5*D4* 50L*2F'",
+                "tool_diameter": "1 mm",
+                "tool_fluteLength": "21.6 mm",
+                "tool_overallLength": "50 mm",
+                "tool_productId": "'R0.5*20.5*D4* 50L*2F'",
+                "tool_productLink": "'https://amzn.eu/d/iVTOabl'",
+                "tool_shaftDiameter": "4 mm",
+                "tool_shoulderLength": "21.6 mm",
+                "tool_taperAngle": "4 degrees",
+                "tool_taperedType": "'tapered_bull_nose'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 1,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 21.6,
+                "NOF": 2,
+                "OAL": 50,
+                "RE": 0.5,
+                "SFDM": 4,
+                "TA": 4,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 5.983397724671544,
+                "shoulder-length": 21.6
+            },
+            "guid": "00b09651-cb7c-4fa9-9d73-4d2823af73a4",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "R0.5*20.5*D4* 50L*2F",
+            "product-link": "https://amzn.eu/d/iVTOabl",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "12ad139b-bf3a-40c4-a1b9-4fd8000ecef8",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 15.707963267948964,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "tapered-type": "tapered_bull_nose",
+            "type": "tapered mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "hss",
+            "description": "Straight End Mill ST2F-D6.0-L22",
+            "expressions": {
+                "tool_bodyLength": "30 mm",
+                "tool_description": "'Straight End Mill ST2F-D6.0-L22'",
+                "tool_fluteLength": "22 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "50 mm",
+                "tool_productId": "'ST2F-D6.0-L22'",
+                "tool_productLink": "'https://amzn.eu/d/8Pw0Mgc'",
+                "tool_shoulderLength": "22 mm",
+                "tool_vendor": "'Spetool'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 30,
+                "LCF": 22,
+                "NOF": 2,
+                "OAL": 50,
+                "SFDM": 6,
+                "assemblyGaugeLength": 30,
+                "shoulder-diameter": 6,
+                "shoulder-length": 22
+            },
+            "guid": "001e2249-8359-4f93-97b6-76142780edb7",
+            "last_modified": 1757786931363,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 7,
+                "length-offset": 7,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 7,
+                "turret": 0
+            },
+            "product-id": "ST2F-D6.0-L22",
+            "product-link": "https://amzn.eu/d/8Pw0Mgc",
+            "reference_guid": "f0fda11b-c633-4f30-97aa-97d981fbe4fe",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_feedCutting": "500 mmpm",
+                            "tool_spindleSpeed": "10000 rpm"
+                        },
+                        "f_n": 0.03333333333333333,
+                        "f_z": 0.025,
+                        "guid": "20cf7542-f502-42e5-93b0-adb68dff592c",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 10000,
+                        "n_ramp": 10000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 188.4955592153876,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "Spetool"
+        },
+        {
+            "BMC": "ti coated",
+            "description": "SpeTool Carbide End Mill ECP3F-D6.0-R60",
+            "expressions": {
+                "tool_bodyLength": "30 mm",
+                "tool_description": "'SpeTool Carbide End Mill ECP3F-D6.0-R60'",
+                "tool_diameter": "6 mm",
+                "tool_fluteLength": "10 mm",
+                "tool_inclusiveAngle": "60 degrees",
+                "tool_material": "'ti coated'",
+                "tool_numberOfFlutes": "3",
+                "tool_overallLength": "50 mm",
+                "tool_productId": "'ECP3F-D6.0-R60'",
+                "tool_productLink": "'https://amzn.eu/d/0JHRrE8'",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "10 mm",
+                "tool_vendor": "'SpeTool'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6,
+                "HAND": true,
+                "LB": 30,
+                "LCF": 10,
+                "NOF": 3,
+                "OAL": 50,
+                "SFDM": 6,
+                "TA": 30,
+                "assemblyGaugeLength": 30,
+                "shoulder-diameter": 6,
+                "shoulder-length": 10,
+                "tip-diameter": 0
+            },
+            "guid": "cad81375-a24a-4cce-b38d-68ace10f59fc",
+            "last_modified": 1757787052813,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 3,
+                "length-offset": 3,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 3,
+                "turret": 0
+            },
+            "product-id": "ECP3F-D6.0-R60",
+            "product-link": "https://amzn.eu/d/0JHRrE8",
+            "reference_guid": "e9bb0999-6e46-43e2-afc1-ea9090368d98",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "500mm/min",
+                            "tool_spindleSpeed": "10000 rpm"
+                        },
+                        "f_n": 0.03333333333333333,
+                        "f_z": 0.016666666666666666,
+                        "guid": "a2c3651b-def4-4daf-98b9-673b83a66008",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 10000,
+                        "n_ramp": 10000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 188.4955592153876,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "SpeTool"
+        },
+        {
+            "BMC": "hss",
+            "description": "",
+            "expressions": {
+                "tool_bodyLength": "32 mm",
+                "tool_diameter": "24 mm",
+                "tool_fluteLength": "6.35 mm",
+                "tool_numberOfFlutes": "3",
+                "tool_overallLength": "41.4 mm",
+                "tool_productLink": "'https://amzn.eu/d/ixzjuwO'",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "6.35 mm",
+                "tool_vendor": "'Baorder'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 24,
+                "DCX": 24,
+                "HAND": true,
+                "LB": 32,
+                "LCF": 6.35,
+                "NOF": 3,
+                "OAL": 41.4,
+                "RE": 0,
+                "SFDM": 6,
+                "TA": 0,
+                "assemblyGaugeLength": 32,
+                "shoulder-diameter": 24,
+                "shoulder-length": 6.35,
+                "upper-radius": 0
+            },
+            "guid": "47a4fa04-3b00-4b0c-86d7-ed816ed43d74",
+            "last_modified": 1757787224500,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 24,
+                "length-offset": 24,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 24,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "https://amzn.eu/d/ixzjuwO",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.06666666666666667,
+                        "guid": "0bc348e6-dbe3-4cd9-842f-c792df6f5479",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 376.9911184307752,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "face mill",
+            "unit": "millimeters",
+            "vendor": "Baorder"
+        },
+        {
+            "BMC": "hss",
+            "description": "8mm chamfer set om 3",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_description": "'8mm chamfer set om 3'",
+                "tool_diameter": "8 mm",
+                "tool_fluteLength": "3.9 mm",
+                "tool_numberOfFlutes": "1",
+                "tool_overallLength": "50 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "6.5 mm",
+                "tool_tipDiameter": "0 mm",
+                "tool_vendor": "'Omärkt'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 8,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 3.9,
+                "NOF": 1,
+                "OAL": 50,
+                "SFDM": 6,
+                "TA": 45,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 6,
+                "shoulder-length": 6.5,
+                "tip-diameter": 0
+            },
+            "guid": "4c47495a-e155-4dcf-968b-e7322ef8023c",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 2,
+                "length-offset": 2,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 2,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.2,
+                        "guid": "355616e5-9c18-4fef-8aa1-556d214c5e2d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 125.66370614359172,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "Omärkt"
+        },
+        {
+            "BMC": "hss",
+            "description": "10mm chamfer set om 3",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_description": "'10mm chamfer set om 3'",
+                "tool_diameter": "10 mm",
+                "tool_fluteLength": "5 mm",
+                "tool_numberOfFlutes": "1",
+                "tool_overallLength": "50 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "9.6 mm",
+                "tool_tipDiameter": "0 mm",
+                "tool_vendor": "'Omärkt'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 10,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 5,
+                "NOF": 1,
+                "OAL": 50,
+                "SFDM": 6,
+                "TA": 45,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 6,
+                "shoulder-length": 9.6,
+                "tip-diameter": 0
+            },
+            "guid": "61613e97-9c1e-412a-a97a-802a703ca7a9",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 2,
+                "length-offset": 2,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 2,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.2,
+                        "guid": "355616e5-9c18-4fef-8aa1-556d214c5e2d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 157.07963267948963,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "Omärkt"
+        },
+        {
+            "BMC": "hss",
+            "description": "12mm chamfer set om 3",
+            "expressions": {
+                "tool_bodyLength": "40 mm",
+                "tool_description": "'12mm chamfer set om 3'",
+                "tool_diameter": "12 mm",
+                "tool_fluteLength": "5.1 mm",
+                "tool_numberOfFlutes": "1",
+                "tool_overallLength": "50 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "9.6 mm",
+                "tool_tipDiameter": "0.9 mm",
+                "tool_vendor": "'Omärkt'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12,
+                "HAND": true,
+                "LB": 40,
+                "LCF": 5.1,
+                "NOF": 1,
+                "OAL": 50,
+                "SFDM": 6,
+                "TA": 45,
+                "assemblyGaugeLength": 40,
+                "shoulder-diameter": 6,
+                "shoulder-length": 9.6,
+                "tip-diameter": 0.9
+            },
+            "guid": "a0c64e53-f81a-45ef-b9f5-2b03ba629b78",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 2,
+                "length-offset": 2,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 2,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.2,
+                        "guid": "355616e5-9c18-4fef-8aa1-556d214c5e2d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 188.4955592153876,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "chamfer mill",
+            "unit": "millimeters",
+            "vendor": "Omärkt"
+        },
+        {
+            "BMC": "hss",
+            "description": "TURKOS 18",
+            "expressions": {
+                "tool_bodyLength": "35 mm",
+                "tool_description": "'TURKOS 18'",
+                "tool_diameter": "18 mm",
+                "tool_fluteLength": "13 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "45 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "13.5 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 18,
+                "HAND": true,
+                "LB": 35,
+                "LCF": 13,
+                "NOF": 2,
+                "OAL": 45,
+                "SFDM": 6,
+                "assemblyGaugeLength": 35,
+                "shoulder-diameter": 18,
+                "shoulder-length": 13.5
+            },
+            "guid": "70252c93-6ed1-40f9-b17b-c6b9d0e398ed",
+            "last_modified": 1757791320246,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 13,
+                "length-offset": 13,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 13,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "1500 mmpm",
+                            "tool_spindleSpeed": "20000 rpm",
+                            "use_tool_stepover": "false"
+                        },
+                        "f_n": 0.016666666666666666,
+                        "f_z": 0.0375,
+                        "guid": "4b0060da-b126-444c-b7e6-642e07dbaf0d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 20000,
+                        "n_ramp": 20000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 1130.9733552923256,
+                        "v_f": 1500,
+                        "v_f_leadIn": 1500,
+                        "v_f_leadOut": 1500,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1500
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "GRÖN T-fräs 7.1",
+            "expressions": {
+                "tool_bodyLength": "36 mm",
+                "tool_description": "'GRÖN T-fräs 7.1'",
+                "tool_diameter": "7.1 mm",
+                "tool_fluteLength": "4.65 mm",
+                "tool_numberOfFlutes": "1",
+                "tool_overallLength": "46.5 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "14.5 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 7.1,
+                "HAND": true,
+                "LB": 36,
+                "LCF": 4.65,
+                "NOF": 1,
+                "OAL": 46.5,
+                "RE": 0,
+                "SFDM": 6,
+                "assemblyGaugeLength": 36,
+                "shoulder-diameter": 6,
+                "shoulder-length": 14.5
+            },
+            "guid": "efa1dddb-e83e-45a5-bbd5-f50d4a658263",
+            "last_modified": 1757791320247,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 21,
+                "length-offset": 21,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 21,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "700 mmpm",
+                            "tool_spindleSpeed": "10000 rpm"
+                        },
+                        "f_n": 0.03333333333333333,
+                        "f_z": 0.07,
+                        "guid": "c2462b0a-a0ad-4549-bf7c-a00ede879bd0",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 10000,
+                        "n_ramp": 10000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 223.0530784048753,
+                        "v_f": 700,
+                        "v_f_leadIn": 700,
+                        "v_f_leadOut": 700,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 700
+                    }
+                ]
+            },
+            "type": "slot mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "GRÖN T-fräs 9.2",
+            "expressions": {
+                "tool_bodyLength": "36 mm",
+                "tool_description": "'GRÖN T-fräs 9.2'",
+                "tool_diameter": "9.2 mm",
+                "tool_fluteLength": "4.6 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "46 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "14.5 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 9.2,
+                "HAND": true,
+                "LB": 36,
+                "LCF": 4.6,
+                "NOF": 2,
+                "OAL": 46,
+                "RE": 0,
+                "SFDM": 6,
+                "assemblyGaugeLength": 36,
+                "shoulder-diameter": 6,
+                "shoulder-length": 14.5
+            },
+            "guid": "4fc7e167-3202-4ca4-b5c0-8e1ff7f3030c",
+            "last_modified": 1757791320247,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 21,
+                "length-offset": 21,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 21,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "700 mmpm",
+                            "tool_spindleSpeed": "10000 rpm"
+                        },
+                        "f_n": 0.03333333333333333,
+                        "f_z": 0.035,
+                        "guid": "c2462b0a-a0ad-4549-bf7c-a00ede879bd0",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 10000,
+                        "n_ramp": 10000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 289.026524130261,
+                        "v_f": 700,
+                        "v_f_leadIn": 700,
+                        "v_f_leadOut": 700,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 700
+                    }
+                ]
+            },
+            "type": "slot mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "GRÖN T-fräs 12.3",
+            "expressions": {
+                "tool_bodyLength": "36 mm",
+                "tool_description": "'GRÖN T-fräs 12.3'",
+                "tool_diameter": "12.3 mm",
+                "tool_fluteLength": "5.6 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "46.3 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "12.7 mm"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12.3,
+                "HAND": true,
+                "LB": 36,
+                "LCF": 5.6,
+                "NOF": 2,
+                "OAL": 46.3,
+                "RE": 0,
+                "SFDM": 6,
+                "assemblyGaugeLength": 36,
+                "shoulder-diameter": 6,
+                "shoulder-length": 12.7
+            },
+            "guid": "29ee1f59-6980-4c83-8777-352c7e8630ed",
+            "last_modified": 1757791320247,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 21,
+                "length-offset": 21,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 21,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "reference_guid": "<NEW TOOL GUID>",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "700 mmpm",
+                            "tool_spindleSpeed": "10000 rpm"
+                        },
+                        "f_n": 0.03333333333333333,
+                        "f_z": 0.035,
+                        "guid": "c2462b0a-a0ad-4549-bf7c-a00ede879bd0",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 10000,
+                        "n_ramp": 10000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 386.4158963915445,
+                        "v_f": 700,
+                        "v_f_leadIn": 700,
+                        "v_f_leadOut": 700,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 700
+                    }
+                ]
+            },
+            "type": "slot mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "TURKOS 6.5",
+            "expressions": {
+                "tool_bodyLength": "33 mm",
+                "tool_description": "'TURKOS 6.5'",
+                "tool_diameter": "6.5 mm",
+                "tool_fluteLength": "6 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "43 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "8.7 mm",
+                "tool_vendor": "''"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6.5,
+                "HAND": true,
+                "LB": 33,
+                "LCF": 6,
+                "NOF": 2,
+                "OAL": 43,
+                "SFDM": 6,
+                "assemblyGaugeLength": 33,
+                "shoulder-diameter": 6.5,
+                "shoulder-length": 8.7
+            },
+            "guid": "991227d3-2015-429f-915f-9a73ad586a35",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 34,
+                "length-offset": 34,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 34,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "611e3d4c-c8bd-4575-87c3-81daef8d8876",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 102.10176124166829,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "TURKOS 8",
+            "expressions": {
+                "tool_bodyLength": "32 mm",
+                "tool_description": "'TURKOS 8'",
+                "tool_diameter": "8 mm",
+                "tool_fluteLength": "7 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "42 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "9.8 mm",
+                "tool_vendor": "''"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 8,
+                "HAND": true,
+                "LB": 32,
+                "LCF": 7,
+                "NOF": 2,
+                "OAL": 42,
+                "SFDM": 6,
+                "assemblyGaugeLength": 32,
+                "shoulder-diameter": 8,
+                "shoulder-length": 9.8
+            },
+            "guid": "8873bf40-8a67-4732-a67a-011ed055702f",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 34,
+                "length-offset": 34,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 34,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "611e3d4c-c8bd-4575-87c3-81daef8d8876",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 125.66370614359172,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "TURKOS 12.4",
+            "expressions": {
+                "tool_bodyLength": "33.7 mm",
+                "tool_description": "'TURKOS 12.4'",
+                "tool_diameter": "12.4 mm",
+                "tool_fluteLength": "9 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "43.7 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "11.6 mm",
+                "tool_vendor": "''"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12.4,
+                "HAND": true,
+                "LB": 33.7,
+                "LCF": 9,
+                "NOF": 2,
+                "OAL": 43.7,
+                "SFDM": 6,
+                "assemblyGaugeLength": 33.7,
+                "shoulder-diameter": 12.4,
+                "shoulder-length": 11.6
+            },
+            "guid": "d463068a-e654-4a0f-8acc-bfe4861c7e4c",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 34,
+                "length-offset": 34,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 34,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "611e3d4c-c8bd-4575-87c3-81daef8d8876",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 194.7787445225672,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        },
+        {
+            "BMC": "hss",
+            "description": "TURKOS 12.4",
+            "expressions": {
+                "tool_bodyLength": "33.7 mm",
+                "tool_description": "'TURKOS 12.4'",
+                "tool_diameter": "12.4 mm",
+                "tool_fluteLength": "9 mm",
+                "tool_numberOfFlutes": "2",
+                "tool_overallLength": "43.7 mm",
+                "tool_shaftDiameter": "6 mm",
+                "tool_shoulderLength": "11.6 mm",
+                "tool_vendor": "''"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 12.4,
+                "HAND": true,
+                "LB": 33.7,
+                "LCF": 9,
+                "NOF": 2,
+                "OAL": 43.7,
+                "SFDM": 6,
+                "assemblyGaugeLength": 33.7,
+                "shoulder-diameter": 12.4,
+                "shoulder-length": 11.6
+            },
+            "guid": "1d41e550-e72d-458b-a2b4-5d03eda8609c",
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 34,
+                "length-offset": 34,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 34,
+                "turret": 0
+            },
+            "product-id": "",
+            "product-link": "",
+            "start-values": {
+                "presets": [
+                    {
+                        "f_n": 0.06666666666666667,
+                        "f_z": 0.1,
+                        "guid": "611e3d4c-c8bd-4575-87c3-81daef8d8876",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 5000,
+                        "n_ramp": 5000,
+                        "name": "Default preset",
+                        "ramp-angle": 2,
+                        "tool-coolant": "flood",
+                        "use-stepdown": false,
+                        "use-stepover": false,
+                        "v_c": 194.7787445225672,
+                        "v_f": 1000,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 333.3333333333333,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 1000
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": ""
+        }
+    ],
+    "version": 35
+}
